@@ -1,0 +1,338 @@
+
+
+
+    
+    
+    <title>Round 3 KPI Analysis</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+        h1, h2, h3 {
+            color: #1a2533;
+            border-bottom: 2px solid #eef2f7;
+            padding-bottom: 10px;
+            margin-top: 20px;
+        }
+        h1 { font-size: 2em; }
+        h2 { font-size: 1.5em; }
+        h3 { font-size: 1.2em; border-bottom: 1px solid #eef2f7;}
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+            vertical-align: middle;
+        }
+        th {
+            background-color: #f2f6fa;
+            font-weight: bold;
+            color: #334e68;
+        }
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        tr:hover {
+            background-color: #f1f5f9;
+        }
+        .dot {
+            height: 12px;
+            width: 12px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+        .green { background-color: #28a745; }
+        .yellow { background-color: #ffc107; }
+        .red { background-color: #dc3545; }
+
+        .team-evaluation {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-left: 4px solid #334e68;
+            background-color: #fdfdfd;
+            border-radius: 0 4px 4px 0;
+        }
+        .team-evaluation ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .team-evaluation li {
+            margin-bottom: 5px;
+        }
+        strong {
+            color: #1a2533;
+        }
+    </style>
+
+
+
+<div class="container">
+
+    <h1>Round 3 Performance Analysis</h1>
+
+    <h2>Comprehensive KPI Comparison Table</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Team Name</th>
+                <th>Inventory Turnover</th>
+                <th>Demand Forecast Accuracy (Finished Goods Inventory)</th>
+                <th>Supply Chain Cost (Total Unit Cost)</th>
+                <th>Supply Chain Mgmt. Cost (Per Unit)</th>
+                <th>Return on Equity (ROE)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Aram</strong></td>
+                <td>0.65 <span class="dot yellow"></span></td>
+                <td>0 Units <span class="dot green"></span></td>
+                <td>$5.84 <span class="dot green"></span></td>
+                <td>$1.47 <span class="dot green"></span></td>
+                <td>5.00% <span class="dot green"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Brian</strong></td>
+                <td>1.51 <span class="dot green"></span></td>
+                <td>0 Units <span class="dot green"></span></td>
+                <td>$7.52 <span class="dot red"></span></td>
+                <td>$1.10 <span class="dot green"></span></td>
+                <td>-34.54% <span class="dot red"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Domique</strong></td>
+                <td>0.85 <span class="dot green"></span></td>
+                <td>0 Units <span class="dot green"></span></td>
+                <td>$6.25 <span class="dot green"></span></td>
+                <td>$1.03 <span class="dot green"></span></td>
+                <td>-2.44% <span class="dot red"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Flora</strong></td>
+                <td>0.48 <span class="dot yellow"></span></td>
+                <td>333,104 Units <span class="dot red"></span></td>
+                <td>$7.00 <span class="dot red"></span></td>
+                <td>$1.52 <span class="dot yellow"></span></td>
+                <td>2.88% <span class="dot green"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Hugo</strong></td>
+                <td>0.39 <span class="dot red"></span></td>
+                <td>4,331 Units <span class="dot yellow"></span></td>
+                <td>$8.01 <span class="dot red"></span></td>
+                <td>$1.47 <span class="dot green"></span></td>
+                <td>1.95% <span class="dot green"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Ivy</strong></td>
+                <td>2.28 <span class="dot green"></span></td>
+                <td>0 Units <span class="dot green"></span></td>
+                <td>$5.81 <span class="dot green"></span></td>
+                <td>$1.25 <span class="dot green"></span></td>
+                <td>2.76% <span class="dot green"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Jasmine</strong></td>
+                <td>0.45 <span class="dot red"></span></td>
+                <td>0 Units <span class="dot green"></span></td>
+                <td>$6.75 <span class="dot yellow"></span></td>
+                <td>$1.30 <span class="dot green"></span></td>
+                <td>3.61% <span class="dot green"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Katie</strong></td>
+                <td>0.59 <span class="dot yellow"></span></td>
+                <td>0 Units <span class="dot green"></span></td>
+                <td>$6.34 <span class="dot yellow"></span></td>
+                <td>$1.20 <span class="dot green"></span></td>
+                <td>4.56% <span class="dot green"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Laura</strong></td>
+                <td>0.28 <span class="dot red"></span></td>
+                <td>0 Units <span class="dot green"></span></td>
+                <td>$7.57 <span class="dot red"></span></td>
+                <td>$2.66 <span class="dot red"></span></td>
+                <td>-3.94% <span class="dot red"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Manaal</strong></td>
+                <td>0.43 <span class="dot red"></span></td>
+                <td>0 Units <span class="dot green"></span></td>
+                <td>$6.45 <span class="dot yellow"></span></td>
+                <td>$1.66 <span class="dot yellow"></span></td>
+                <td>-0.91% <span class="dot yellow"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Sabiha</strong></td>
+                <td>0.24 <span class="dot red"></span></td>
+                <td>0 Units <span class="dot green"></span></td>
+                <td>$8.26 <span class="dot red"></span></td>
+                <td>$2.36 <span class="dot red"></span></td>
+                <td>1.48% <span class="dot green"></span></td>
+            </tr>
+            <tr>
+                <td><strong>Yuki</strong></td>
+                <td>0.51 <span class="dot yellow"></span></td>
+                <td>0 Units <span class="dot green"></span></td>
+                <td>$7.34 <span class="dot red"></span></td>
+                <td>$2.08 <span class="dot red"></span></td>
+                <td>-1.20% <span class="dot yellow"></span></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div style="font-size: 0.9em;">
+        <strong>Performance Key:</strong> 
+        <span class="dot green"></span> Strong Performance | 
+        <span class="dot yellow"></span> Average / Needs Attention | 
+        <span class="dot red"></span> Weak Performance
+    </div>
+
+    <h2>Detailed Team-by-Team Evaluation and Recommendations</h2>
+
+    <div class="team-evaluation">
+        <h3>Aram</h3>
+        <p><strong>Evaluation:</strong> Aram's performance is a masterclass in profitability. Achieving the <strong>highest ROE (5.00%)</strong> despite not having the highest sales volume demonstrates a sharp focus on margin and cost control. Their total unit cost is exceptionally low ($5.84), allowing their premium price of $8.00 to generate significant profit. The perfect demand forecast shows excellent operational planning. Their only minor weakness is an average inventory turnover, which suggests their raw material stock of ~$2.4M is slightly high for their production levels, leading to unnecessary holding costs.</p>
+        <p><strong>Recommendations:</strong></p>
+        <ul>
+            <li><strong>Strategic Growth:</strong> You have successfully built a profitable foundation. Now, use those profits to grow. Your product image (0.33) is low for a premium-priced product. <strong>Reinvest a portion of your profits into marketing</strong> to build your brand. A stronger brand will not only justify your current price but may allow you to increase it further in the future.</li>
+            <li><strong>Operational Tweak:</strong> To improve your inventory turnover and free up cash, slightly reduce your <code>Material purchasing quantity</code> in the next round. Aim to hold enough material for your production forecast plus a small safety buffer, rather than a large surplus. This will reduce your warehouse expenses and improve liquidity.</li>
+        </ul>
+    </div>
+
+    <div class="team-evaluation">
+        <h3>Brian</h3>
+        <p><strong>Evaluation:</strong> Brian's strategy is a case study in "growth at any cost," and the cost has been immense. The pursuit of market share (11%) and product image (3.97) via a rock-bottom price ($4.20) and extreme marketing spend ($700,000) has led to financial ruin, evidenced by a catastrophic <strong>ROE of -34.54%</strong>. Your price is more than a dollar below your Cost of Goods Sold ($5.24), meaning every sale actively destroys value. While your management cost per unit is lean ($1.10), it is a footnote in a story of massive operational losses.</p>
+        <p><strong>Recommendations:</strong></p>
+        <ol>
+            <li><strong>Emergency Pricing Pivot:</strong> This is your #1 priority. You must raise your price to a level that ensures profitability. Your total unit cost is $7.52. A price <strong>above $7.60 is mandatory for survival</strong>. Do not be afraid to lose market share; a smaller, profitable company is infinitely better than a large, bankrupt one.</li>
+            <li><strong>Drastic Marketing Cut:</strong> Your marketing spend is unsustainable. <strong>Reduce it immediately to under $200,000</strong>. This will have a significant positive impact on your total unit cost and is a critical step to stop burning cash. Your focus must shift entirely from brand image to financial solvency.</li>
+        </ol>
+    </div>
+
+    <div class="team-evaluation">
+        <h3>Domique</h3>
+        <p><strong>Evaluation:</strong> Domique is a powerhouse of operational efficiency that is being crippled by a single poor decision. They have the <strong>lowest supply chain management cost ($1.03/unit)</strong> in the game and a highly competitive total unit cost ($6.25). Their operations are lean, effective, and primed for high profitability. However, by setting their price at $5.80, they are knowingly selling at a loss on a per-unit basis, which turned a potential top-three company into a loss-maker (-2.44% ROE).</p>
+        <p><strong>Recommendations:</strong></p>
+        <ul>
+            <li><strong>Correct Your Price:</strong> Your path to profitability is incredibly straightforward. You do not need a strategic overhaul. <strong>Increase your price to the $7.00-$7.50 range.</strong> This will immediately leverage your superb cost structure to generate strong profits.</li>
+            <li><strong>Maintain Operational Excellence:</strong> Continue your excellent management of overhead and production costs. Once your pricing is corrected, your lean operations will become a powerful competitive advantage, allowing you to achieve one of the highest profit margins in the simulation. Don't change what's working on the cost side.</li>
+        </ul>
+    </div>
+    
+    <div class="team-evaluation">
+        <h3>Flora</h3>
+        <p><strong>Evaluation:</strong> Flora's top ranking in NPV is deceptive and at high risk. The glaring red flag is the <strong>massive finished goods inventory of 333,104 units</strong>—a severe forecasting failure. This error has tied up millions in capital and resulted in high warehousing costs ($183,207), which inflated their total unit cost ($7.00). While they scraped a positive ROE (2.88%) likely due to past performance, this operational blunder has severely damaged their financial health for the coming rounds.</p>
+        <p><strong>Recommendations:</strong></p>
+        <ol>
+            <li><strong>Immediate Inventory Liquidation:</strong> Your goal for the next round is to sell off your excess inventory. <strong>Drastically reduce your <code>Production request</code></strong> to a level far below your sales forecast. You must clear this inventory to restore cash flow.</li>
+            <li><strong>Root Cause Analysis:</strong> You must understand why your forecast was off by nearly 60%. Was your price of $7.90 too high for the market, or was your marketing spend of $225,000 not effective enough? A repeat of this error will be devastating. Analyze competitor pricing and sales volumes to recalibrate your expectations.</li>
+            <li><strong>Focus on Cash Flow:</strong> The capital tied up in your inventory is unavailable for other uses. Clearing this inventory should be your main financial goal to improve liquidity and reduce unnecessary carrying costs.</li>
+        </ol>
+    </div>
+    
+    <div class="team-evaluation">
+        <h3>Hugo</h3>
+        <p><strong>Evaluation:</strong> Hugo has found a way to be profitable (1.95% ROE), but it is through a brute-force, inefficient strategy. Their total unit cost is the second-highest in the industry ($8.01), driven by an enormous marketing budget ($850,000). Their high price of $8.50 is doing all the work to maintain a slim margin. Furthermore, their inventory turnover (0.39) is among the worst, indicating bloated raw material stocks and high carrying costs.</p>
+        <p><strong>Recommendations:</strong></p>
+        <ul>
+            <li><strong>Optimize Marketing Spend:</strong> Your marketing ROI is likely very low. <strong>Cut your marketing budget significantly, perhaps to the $400,000-$500,000 range,</strong> and measure the impact on sales. This will dramatically lower your total unit cost and increase your profit per sale. You are likely well past the point of diminishing returns.</li>
+            <li><strong>Improve Inventory Management:</strong> Your low turnover is a drag on profitability. Reduce your raw material purchases to better match your production needs. Your raw material inventory value of ~$8.6M is excessive and is costing you dearly in warehousing fees. This will free up cash and lower your overhead, further improving your bottom line.</li>
+        </ul>
+    </div>
+    
+    <div class="team-evaluation">
+        <h3>Ivy</h3>
+        <p><strong>Evaluation:</strong> Ivy is the star of operational excellence. They boast the <strong>highest inventory turnover (2.28)</strong> and the <strong>lowest total unit cost ($5.81)</strong>, a powerful and enviable combination. Their supply chain management is lean, and their strategy is balanced, leading to a healthy ROE. They are well-positioned for future growth and have the most efficient end-to-end supply chain in the simulation. This demonstrates a deep understanding of the relationship between purchasing, production, and sales.</p>
+        <p><strong>Recommendations:</strong></p>
+        <ul>
+            <li><strong>Scale with Confidence:</strong> You have a winning model. The next step is to scale it. Consider slightly increasing production to test if you can capture more market demand without compromising your cost structure. Your efficiency gives you a significant buffer.</li>
+            <li><strong>Strategic Investment:</strong> Use your strong financial position and lean operations to your advantage. You could reinvest in marketing to build your product image (currently a low 0.47) and capture more market share, or simply continue to enjoy your high margins and accumulate cash for future strategic moves. You have more options than any other team.</li>
+        </ul>
+    </div>
+    
+    <div class="team-evaluation">
+        <h3>Jasmine</h3>
+        <p><strong>Evaluation:</strong> Jasmine is a strong, profitable competitor with a solid ROE of 3.61%. Their supply chain management costs are lean, and their pricing strategy is effective. Their primary, and significant, weakness is a very low inventory turnover (0.45). This indicates they are holding an excessive amount of raw materials (~$7.9M) relative to their production needs. This ties up a massive amount of cash and adds unnecessary warehousing costs, weighing down what would otherwise be a stellar performance.</p>
+        <p><strong>Recommendations:</strong></p>
+        <ul>
+            <li><strong>Optimize Inventory Immediately:</strong> This is your most critical action item. Your sales volume is high (591,763 units), but your raw material inventory is disproportionately large. <strong>Dramatically reduce your <code>Material purchasing quantity</code></strong> to better align with your production cycle. Adopting a "just-in-time" philosophy will improve your turnover ratio, significantly boost cash flow, and reduce your overhead costs.</li>
+            <li><strong>Leverage Freed Cash:</strong> Once you reduce your inventory, the freed-up capital can be used more effectively. Consider paying down any loans to reduce interest expenses or making strategic investments in marketing to further boost your strong market position.</li>
+        </ul>
+    </div>
+    
+    <div class="team-evaluation">
+        <h3>Katie</h3>
+        <p><strong>Evaluation:</strong> Katie is a top-tier performer, second only to Aram in ROE (4.56%). They have a brilliant, balanced strategy with high sales volume, good pricing ($7.88), and excellent cost control across the board. Their performance is strong in every category with no glaring weaknesses. They have successfully balanced the pursuit of market share with strong financial discipline, creating a robust and highly profitable business model.</p>
+        <p><strong>Recommendations:</strong></p>
+        <ul>
+            <li><strong>Focus on Consistency:</strong> Your strategy is working exceptionally well. The primary goal should be to maintain this high level of performance. Continue your disciplined approach to pricing and cost management.</li>
+            <li><strong>Monitor and Adapt:</strong> Keep a close eye on your competitors. If they start to compete more aggressively on price or marketing, be prepared to adapt. You have the financial health to defend your market share. Consider small, incremental investments in marketing to further solidify your brand and create a buffer against competitors.</li>
+        </ul>
+    </div>
+    
+    <div class="team-evaluation">
+        <h3>Laura</h3>
+        <p><strong>Evaluation:</strong> Laura is in a critical situation. Their performance is hampered by a combination of low sales volume (240,968 units) and a devastatingly high cost structure. Their total unit cost ($7.57) and supply chain management cost ($2.66/unit) are both among the worst in the industry. This toxic mix makes profitability impossible at their current price ($6.00) and has resulted in a poor ROE of -3.94%.</p>
+        <p><strong>Recommendations:</strong></p>
+        <ol>
+            <li><strong>Increase Sales Volume:</strong> Your fixed costs are crushing you because they are spread over too few units. You must find a way to sell more. Analyze why your volume is so low. Is your price too high for your low product image (0.21)? Is your marketing budget ($10,000) completely ineffective? You must stimulate demand.</li>
+            <li><strong>Attack Overhead Costs:</strong> Your supply chain management cost is the highest in the game. You must investigate the cause. Your raw material inventory is large for your sales volume; reducing it will lower warehousing costs. Scrutinize every administrative expense.</li>
+        </ol>
+    </div>
+    
+    <div class="team-evaluation">
+        <h3>Manaal</h3>
+        <p><strong>Evaluation:</strong> Manaal is on the brink, hovering just below profitability with a -0.91% ROE. Their performance is average to poor across most metrics. A low inventory turnover (0.43) and slightly high management costs ($1.66/unit) are key contributors to their small loss. They don't face a major crisis like Brian, but they lack a clear competitive advantage and are being outperformed by more efficient competitors. Their strategy feels passive and unfocused.</p>
+        <p><strong>Recommendations:</strong></p>
+        <ul>
+            <li><strong>Find an Edge:</strong> You must decide how you want to compete. Will you be a cost leader or a brand differentiator? Right now, you are neither. Focus on one area for improvement. A good starting point would be to **optimize your inventory** by reducing your large raw material stock (~$4.5M) to improve cash flow and cut costs.</li>
+            <li><strong>Incremental Gains:</strong> Focus on small wins. A slightly higher price, a more efficient marketing spend, or a reduction in warehousing costs could be enough to push you into positive ROE territory. A small profit is better than a small loss.</li>
+        </ul>
+    </div>
+    
+    <div class="team-evaluation">
+        <h3>Sabiha</h3>
+        <p><strong>Evaluation:</strong> Sabiha's positive ROE (1.48%) is highly deceptive and masks a deeply inefficient operation. They have the **worst inventory turnover (0.24)** and the **highest total unit cost ($8.26)** in the game. Their supply chain management costs are also alarmingly high ($2.36/unit). They are profitable only because their very high price ($9.00) is barely covering these massive costs. This is an extremely risky and unsustainable position; any drop in price or sales volume would lead to huge losses.</p>
+        <p><strong>Recommendations:</strong></p>
+        <ul>
+            <li><strong>Declare War on Costs:</strong> This is your absolute priority. Your operation is bloated and inefficient. Start by **slashing your raw material purchasing**; an inventory value of nearly $8M for your sales level is unacceptable and the primary driver of your high costs.</li>
+            <li><strong>Improve Efficiency:</strong> You must find and eliminate the drivers of your high supply chain management costs. Your business is too inefficient to support your premium pricing strategy long-term. Streamline every possible process.</li>
+        </ul>
+    </div>
+    
+    <div class="team-evaluation">
+        <h3>Yuki</h3>
+        <p><strong>Evaluation:</strong> Similar to Sabiha and Laura, Yuki is suffering from a high-cost structure, particularly in supply chain management ($2.08/unit). Their sales volume is among the lowest in the simulation, which means their fixed administrative and warehousing costs are spread over too few units, leading to a negative ROE (-1.20%). Their strategy lacks a clear path to profitability.</p>
+        <p><strong>Recommendations:</strong></p>
+        <ol>
+            <li><strong>Boost Sales Volume:</strong> You must increase your sales to better absorb your fixed costs. Analyze your current strategy. Is your price of $6.80 competitive? Is your marketing spend of $185,000 driving sufficient demand? You must find a way to get more product out the door profitably.</li>
+            <li><strong>Cut Overhead and Streamline:</strong> Simultaneously, you must investigate why your management costs are so high. A leaner operation is essential for survival and future profitability. Reducing inventory and scrutinizing administrative expenses are the first steps.</li>
+        </ol>
+    </div>
+
+</div>
+
+
